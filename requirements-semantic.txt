@@ -1,0 +1,2 @@
+# Optional semantic model support (downloads model weights on first use)
+sentence-transformers==3.3.1
